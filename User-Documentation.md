@@ -1,4 +1,4 @@
-# User Documentation
+# Overview
 Text adventures are fun single-player games that take place using text. They can be like a choose-your-own adventure book, or allow you to type a response that the game then handles.
 
 ## How to Play
