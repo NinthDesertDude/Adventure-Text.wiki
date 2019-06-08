@@ -8,7 +8,7 @@ Any pictures will appear at the top of the screen.
 Output text (green and purple in the picture) is the game.  
 Options (orange in the picture) can be clicked to go to other pages.  
 The textbox (that says "I can type here, too") lets you type a response.  
-![Screenshot of program](http://i.imgur.com/fWNH99i.png)
+![Welcome to the text adventure game! Features: text input & output. Fork links, in-line and in a list. Loading sounds, images, forks, and other files. Text-to-speech and speech-to-text. Variable support. Random numbers. Display customization. So have fun! Option that says "click to go to another page". Option that says "This is one way to progress the game". Option that says "You can also use a textbox". Textbox with input that says "I can type here, too".](http://i.imgur.com/fWNH99i.png)
 
 ## Page Structure
 Choose your own adventure games are like books except that the paths you choose to land on a particular page can completely change the story. To support these kinds of games, the TextAdventure engine uses a special syntax. The book is contained in a single text file, and each page is represented as individual entries, each of which has a name.
